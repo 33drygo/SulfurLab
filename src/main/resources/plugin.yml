@@ -1,0 +1,24 @@
+name: SulfurLab
+version: '${version}'
+main: dev.drygo.sulfurlab.SulfurLab
+api-version: 26.2
+authors: [ 33drygo ]
+description: Your personal lab for crafting Sulfur Cubes with custom physics.
+website: https://modrinth.com/plugin/sulfurlab
+commands:
+  sulfurlab:
+    description: SulfurLab main command.
+    usage: /sulfurlab
+permissions:
+  sulfurlab.admin:
+    description: Grants access to all features.
+    default: op
+    children:
+      sulfurlab.sulfur: true
+      sulfurlab.reload: true
+  sulfurlab.sulfur:
+    description: Manage Sulfur Cubes.
+    default: op
+  sulfurlab.reload:
+    description: Reload the plugin configuration.
+    default: op

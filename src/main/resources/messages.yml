@@ -1,0 +1,49 @@
+prefix: "#FFF580&lSulfur#E3FAFF&lLab#7C8A8F∙&r"
+reload:
+  success: "%prefix% #a0ff72Configuration reloaded."
+sulfur:
+  common:
+    not_found: "%prefix% #FB7185No Sulfur Cube named #ff9caa%name%#FB7185."
+    entity_lost: "%prefix% #FB7185The entity for #ff9caa%name% #FB7185is not loaded or no longer exists."
+  create:
+    success: "%prefix% #a0ff72Created Sulfur Cube #ffffff%name%#a0ff72."
+    exists: "%prefix% #FB7185A Sulfur Cube named #ff9caa%name% #FB7185already exists."
+    usage: "%prefix% #FB7185Usage: #ff9caa/sulfurlab new [name] [-b/-f/-a value] [-i blockId]"
+    missing_flag: "%prefix% #FB7185Missing value for flag #ff9caa%flag%#FB7185."
+    unknown_flag: "%prefix% #FB7185Unknown flag #ff9caa%flag%#FB7185."
+  property:
+    set: "%prefix% #a0ff72Set #ffffff%property% #a0ff72of #ffffff%name% #a0ff72to #ffffff%value%#a0ff72."
+    unset: "%prefix% #a0ff72Reset #ffffff%property% #a0ff72of #ffffff%name% #a0ff72to default (#ffffff%value%#a0ff72)."
+    invalid: "%prefix% #FB7185Unknown property #ff9caa%property%#FB7185. Use: bounciness, friction, airdrag."
+    out_of_range: "%prefix% #FB7185%property% #ff9caamust be between #FB7185%min% #ff9caaand #FB7185%max% #ff9caa(got #FB7185%value%#ff9caa)."
+  block:
+    set: "%prefix% #a0ff72Set block of #ffffff%name% #a0ff72to #ffffff%block%#a0ff72."
+    invalid: "%prefix% #FB7185'#ff9caa%block%#FB7185' is not a valid block."
+  kill:
+    one: "%prefix% #a0ff72Killed Sulfur Cube #ffffff%name%#a0ff72."
+    all: "%prefix% #a0ff72Killed #ffffff%count% #a0ff72Sulfur Cube(s)."
+  teleport:
+    to: "%prefix% #a0ff72Teleported to #ffffff%name%#a0ff72."
+    to_last: "%prefix% #a0ff72Teleported to #ffffff%name%#a0ff72's last known location #7C8A8F(entity not loaded)."
+    here: "%prefix% #a0ff72Teleported #ffffff%name% #a0ff72to you."
+  glow:
+    on: "%prefix% #ffffff%name% #a0ff72is glowing for #ffffff%seconds%s#a0ff72."
+    off: "%prefix% #a0ff72Stopped glowing #ffffff%name%#a0ff72."
+  rename:
+    success: "%prefix% #a0ff72Renamed #ffffff%name% #a0ff72to #ffffff%new%#a0ff72."
+  list:
+    empty: "%prefix% #fffcdbNo Sulfur Cubes registered."
+    header: "%prefix% #a0ff72Sulfur Cubes (#ffffff%count%#a0ff72)#7C8A8F:"
+    entry: " #7C8A8F∙ #ffffff%name% #8a9ba1(%status%#8a9ba1) #7C8A8F- #fffcdb%world% %x%, %y%, %z% #7C8A8F| #fffcdbb:%bounciness% f:%friction% a:%airdrag% #7C8A8F| #fffcdb%block%"
+  info:
+    header: "%prefix% #a0ff72%name% #7C8A8F(%status%#7C8A8F)"
+    line: " #7C8A8F∙ #8a9ba1%label%#7C8A8F: #fffcdb%value%"
+  editor:
+    soon: "%prefix% #7ea4edThe editor is not implemented yet."
+error:
+  syntax: "%prefix% #FB7185Usage: #ff9caa{command} {syntax}"
+  no_permission: "%prefix% #FB7185You don't have permission."
+  not_in_game: "%prefix% #FB7185This command can only be used in-game."
+  invalid_number: "%prefix% #FB7185'#ff9caa{num}#FB7185' is not a valid number."
+  player_not_online: "%prefix% #FB7185Player #ff9caa{search} #FB7185is not online."
+  unknown_command: "%prefix% #FB7185Unknown command. Type #ff9caa/sulfurlab help #FB7185for help."

@@ -1,0 +1,55 @@
+plugins {
+    id 'java'
+    id 'maven-publish'
+    id 'com.gradleup.shadow' version '9.4.2'
+}
+
+group = 'dev.drygo'
+version = '1.0.0'
+
+repositories {
+    mavenCentral()
+    maven { name = "papermc"; url = uri("https://repo.papermc.io/repository/maven-public/") }
+    maven { url = "https://repo.aikar.co/content/groups/aikar/" }
+}
+
+dependencies {
+    compileOnly 'io.papermc.paper:paper-api:26.2.build.12-alpha'
+    implementation "co.aikar:acf-paper:0.5.1-SNAPSHOT"
+
+    testImplementation platform('org.junit:junit-bom:5.10.0')
+    testImplementation 'org.junit.jupiter:junit-jupiter'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+
+java {
+    toolchain { languageVersion = JavaLanguageVersion.of(25) }
+}
+
+test {
+    useJUnitPlatform()
+}
+
+shadowJar {
+    archiveClassifier.set('')
+    relocate 'co.aikar.commands', 'dev.drygo.sulfurlab.acf'
+    relocate 'co.aikar.locales',  'dev.drygo.sulfurlab.locales'
+}
+
+processResources {
+    filteringCharset = 'UTF-8'
+    def props = [version: version]
+    inputs.properties(props)
+    filesMatching('plugin.yml') { expand(props) }
+}
+
+tasks.build { dependsOn tasks.shadowJar }
+
+publishing {
+    publications {
+        mavenJava(MavenPublication) {
+            artifactId = 'sulfurlab'
+            from components.java
+        }
+    }
+}

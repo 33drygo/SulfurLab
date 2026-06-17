@@ -1,0 +1,14 @@
+# SulfurLab configuration.
+#
+# Sulfur Cubes are persisted in sulfurs.json (generated in this folder at
+# runtime). Edit cubes in-game with /sulfurlab rather than by hand.
+
+# Audio/visual feedback played when a cube is created.
+effects:
+  sounds: true
+  particles: true
+
+# Modrinth update checker (runs once on startup, async).
+update-checker:
+  enabled: true
+  notify-ops: true
