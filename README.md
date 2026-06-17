@@ -2,7 +2,7 @@
 
 <div align="center">
 
-[![Available in Modrinth](https://assets.drygo.dev/uploads/sulfurlab/modrinth/badge-modrinth.png)](https://github.com/33drygo/sulfurlab)
+[![Available in Modrinth](https://assets.drygo.dev/uploads/sulfurlab/modrinth/badge-modrinth.png)](https://modrinth.com/plugin/sulfurlab)
 [![Available for Jitpack](https://assets.drygo.dev/uploads/sulfurlab/modrinth/badge-jitpack.png)](http://wiki.drygo.dev/sulfurlab/en/api/sulfurlab-api)
 <br/>
 ![Requires Java 25](https://assets.drygo.dev/uploads/sulfurlab/modrinth/badge-java-2.png)
