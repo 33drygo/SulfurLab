@@ -1,7 +1,14 @@
 ![Header](https://assets.drygo.dev/uploads/sulfurlab/modrinth/og.png)
 
-[![Source Code in GitHub](https://assets.drygo.dev/uploads/sulfurlab/modrinth/badge-github.png)](https://github.com/33drygo/sulfurlab)
+<div align="center">
+
+[![Available in Modrinth](https://assets.drygo.dev/uploads/sulfurlab/modrinth/badge-modrinth.png)](https://github.com/33drygo/sulfurlab)
 [![Available for Jitpack](https://assets.drygo.dev/uploads/sulfurlab/modrinth/badge-jitpack.png)](http://wiki.drygo.dev/sulfurlab/en/api/sulfurlab-api)
+<br/>
+![Requires Java 25](https://assets.drygo.dev/uploads/sulfurlab/modrinth/badge-java-2.png)
+![Requires Minecraft 26.2+](https://assets.drygo.dev/uploads/sulfurlab/modrinth/badge-mc-3.png)
+
+</div>
 
 # SulfurLab 🧪
 
