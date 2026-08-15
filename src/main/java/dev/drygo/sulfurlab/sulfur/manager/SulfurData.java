@@ -10,7 +10,7 @@ public class SulfurData {
     public static final double DEFAULT_BOUNCINESS = 1.0;
     public static final double DEFAULT_FRICTION = 1.0;
     public static final double DEFAULT_AIR_DRAG = 0.2;
-    public static final String DEFAULT_BLOCK_ID = "minecraft:sulfur";
+    public static final String DEFAULT_BLOCK_ID = null;
 
     public UUID uuid;
     public String world;
