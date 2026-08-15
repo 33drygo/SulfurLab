@@ -130,7 +130,7 @@ public class SulfurCommand extends BaseCommand {
                     "%bounciness%", SulfurManager.format(d.bounciness),
                     "%friction%", SulfurManager.format(d.friction),
                     "%airdrag%", SulfurManager.format(d.airDrag),
-                    "%block%", d.blockId);
+                    "%block%", d.blockId == null ? "none" : d.blockId);
             // Click an entry to teleport to that cube.
             Component entry = LEGACY.deserialize(line)
                     .clickEvent(ClickEvent.runCommand("/sulfurlab tp " + name))
@@ -151,7 +151,7 @@ public class SulfurCommand extends BaseCommand {
         infoLine(sender, "Bounciness", SulfurManager.format(d.bounciness));
         infoLine(sender, "Friction", SulfurManager.format(d.friction));
         infoLine(sender, "Air drag", SulfurManager.format(d.airDrag));
-        infoLine(sender, "Block", d.blockId);
+        infoLine(sender, "Block", d.blockId == null ? "none" : d.blockId);
         infoLine(sender, "Entity", d.uuid == null ? "?" : d.uuid.toString());
     }
 
@@ -347,7 +347,12 @@ public class SulfurCommand extends BaseCommand {
             player.playSound(loc, Sound.BLOCK_NOTE_BLOCK_PLING, 0.4f, 1.2f);
         }
         if (ConfigManager.particlesEnabled() && loc.getWorld() != null) {
-            loc.getWorld().spawnParticle(Particle.GEYSER, loc.clone().add(0, 0.5, 0), 15, 0.3, 0.3, 0.3, 0.0);
+            loc.getWorld().spawnParticle(
+                    Particle.GEYSER,
+                    loc.clone().add(0, 0.5, 0),
+                    15, 0.3, 0.3, 0.3, 0.0,
+                    new Particle.Geyser(4)
+            );
         }
     }
 
