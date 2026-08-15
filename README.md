@@ -144,10 +144,6 @@ Requires a **JDK 25** toolchain.
 
 The shaded jar (ACF relocated) is written to `build/libs/SulfurLab-<version>.jar`.
 
-## License
-
-_Add your license of choice (e.g. MIT) as a `LICENSE` file and reference it here._
-
 ---
 
 *SulfurLab — your personal lab for crafting Sulfur Cubes with custom physics.*
