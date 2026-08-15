@@ -23,7 +23,7 @@ public final class SulfurCubeBuilder {
     private double bounciness = 1.0;
     private double friction = 1.0;
     private double airDrag = 0.2;
-    private String blockId = "minecraft:sulfur";
+    private String blockId = null;
     private Integer size;     // null = leave vanilla default
     private Boolean glowing;  // null = leave as-is
 
@@ -96,10 +96,11 @@ public final class SulfurCubeBuilder {
 
     // On a Sulfur Cube the displayed block is the BODY equipment slot.
     private static void applyBlock(SulfurCube cube, String blockId) {
+        if (blockId == null) return; // null = no tocar el slot actual
+
         EntityEquipment equipment = cube.getEquipment();
-        if (equipment == null) return;
         ItemStack item = null;
-        if (blockId != null && !blockId.isBlank()) {
+        if (!blockId.isBlank()) {
             Material material = Material.matchMaterial(blockId);
             if (material != null && material.isItem()) item = new ItemStack(material);
         }
